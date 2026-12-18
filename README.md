@@ -1,16 +1,72 @@
-## Hi there 👋
+# Hi, I'm Abhiram Reddy Kallem 👋
 
-<!--
-**abhiramreddy2603/abhiramreddy2603** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Computer Science Graduate | Aspiring Data Analyst & Data Scientist
 
-Here are some ideas to get you started:
+I'm a Computer Science graduate from **SRM University AP (2022–2026)** interested in Data Analytics, Data Science and Machine Learning.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy working with data, exploring patterns, building machine learning models and developing practical applications.
+
+## 🛠️ Technical Skills
+
+- **Programming:** Python, SQL, Java, JavaScript
+- **Data Analysis:** Pandas, NumPy, Excel, Power BI
+- **Machine Learning:** Scikit-learn, NLP, TF-IDF, Classification, Recommendation Systems
+- **Web Development:** HTML, CSS, React.js
+- **Tools:** Jupyter Notebook, Git, GitHub, Streamlit
+
+## 🚀 Featured Projects
+
+### 1. NLP Sentiment Analysis
+Machine Learning project that classifies customer reviews into positive, negative and neutral sentiment categories.
+
+- Technologies: Python, NLP, TF-IDF, Scikit-learn
+- [GitHub Repository](https://github.com/abhiramreddy2603/NLP-Sentiment-Analysis)
+- [Live Application](https://nlp-sentiment-analysis-valgymgjjmjax7gyxeu7jl.streamlit.app/)
+
+### 2. Inventory Management – Stock Risk Prediction
+Collaborative Machine Learning project that predicts stockout and overstock risks using Decision Tree classification.
+
+- Technologies: Python, Pandas, Scikit-learn, Streamlit
+- [GitHub Repository](https://github.com/abhiramreddy2603/Inventory-Management)
+- [Live Application](https://inventory-management-dogskzx687l5tscvqqkiaf.streamlit.app/)
+
+### 3. BOOKIE – Book Recommendation System
+Collaborative recommendation system comparing multiple recommendation approaches to provide personalized book suggestions.
+
+- Technologies: Python, Scikit-learn, TF-IDF, Cosine Similarity, Streamlit
+- [GitHub Repository](https://github.com/abhiramreddy2603/Book-recommendation-system)
+- [Live Application](https://book-recommendation-system-sa78wkppmiscr8oyxxswz5.streamlit.app/)
+
+### 4. Advanced Geo Cam
+A React-based web application involving geolocation and camera-related functionality.
+
+- Technologies: React.js, TypeScript
+- [GitHub Repository](https://github.com/abhiramreddy2603/Advance-Geo-Cam)
+
+## 💼 Experience
+
+- **Unipool Pvt. Ltd.** – Operational Intern
+- **Edunet Foundation** – AI/ML Summer Intern (IBM SkillsBuild)
+
+## 🎓 Education
+
+**SRM University AP**
+
+B.Tech – Computer Science and Engineering  
+2022 – 2026
+
+## 📜 Certifications
+
+- IBM SkillsBuild – Artificial Intelligence and Machine Learning
+- AWS Fundamentals Specialization – Coursera
+- Oracle Cloud Infrastructure Certified AI Foundations Associate
+- Oracle Cloud Infrastructure Certified Generative AI Professional
+
+## 📫 Connect With Me
+
+- **GitHub:** [abhiramreddy2603](https://github.com/abhiramreddy2603)
+- **LinkedIn:** Add your LinkedIn profile URL here.
+
+---
+
+*Always learning, building and exploring new technologies.*
