@@ -17,30 +17,30 @@ I enjoy working with data, exploring patterns, building machine learning models 
 ## 🚀 Featured Projects
 
 ### 1. NLP Sentiment Analysis
-Machine Learning project that classifies customer reviews into positive, negative and neutral sentiment categories.
+A Natural Language Processing project that analyzes customer reviews and classifies sentiment into positive, negative and neutral categories using machine learning.
 
-- Technologies: Python, NLP, TF-IDF, Scikit-learn
+- **Technologies:** Python, NLP, TF-IDF, Scikit-learn
 - [GitHub Repository](https://github.com/abhiramreddy2603/NLP-Sentiment-Analysis)
 - [Live Application](https://nlp-sentiment-analysis-valgymgjjmjax7gyxeu7jl.streamlit.app/)
 
 ### 2. Inventory Management – Stock Risk Prediction
-Collaborative Machine Learning project that predicts stockout and overstock risks using Decision Tree classification.
+A collaborative Machine Learning project that predicts inventory stockout and overstock risks using Decision Tree classification.
 
-- Technologies: Python, Pandas, Scikit-learn, Streamlit
+- **Technologies:** Python, Pandas, Scikit-learn, Streamlit
 - [GitHub Repository](https://github.com/abhiramreddy2603/Inventory-Management)
 - [Live Application](https://inventory-management-dogskzx687l5tscvqqkiaf.streamlit.app/)
 
 ### 3. BOOKIE – Book Recommendation System
-Collaborative recommendation system comparing multiple recommendation approaches to provide personalized book suggestions.
+A collaborative recommendation system comparing multiple recommendation approaches to provide personalized book suggestions.
 
-- Technologies: Python, Scikit-learn, TF-IDF, Cosine Similarity, Streamlit
+- **Technologies:** Python, Scikit-learn, TF-IDF, Cosine Similarity, Streamlit
 - [GitHub Repository](https://github.com/abhiramreddy2603/Book-recommendation-system)
 - [Live Application](https://book-recommendation-system-sa78wkppmiscr8oyxxswz5.streamlit.app/)
 
 ### 4. Advanced Geo Cam
 A React-based web application involving geolocation and camera-related functionality.
 
-- Technologies: React.js, TypeScript
+- **Technologies:** React.js, TypeScript
 - [GitHub Repository](https://github.com/abhiramreddy2603/Advance-Geo-Cam)
 
 ## 💼 Experience
@@ -65,7 +65,7 @@ B.Tech – Computer Science and Engineering
 ## 📫 Connect With Me
 
 - **GitHub:** [abhiramreddy2603](https://github.com/abhiramreddy2603)
-- **LinkedIn:** Add your LinkedIn profile URL here.
+- **LinkedIn:** [Abhiram Reddy Kallem](https://www.linkedin.com/in/abhiramreddykallem/)
 
 ---
 
